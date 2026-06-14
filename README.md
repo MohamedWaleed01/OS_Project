@@ -75,23 +75,6 @@ The program creates:
 - A line chart for each algorithm showing disk arm movement over time
 - A bar chart comparing total seek distances across all algorithms
 
-## Requirements
-
-Install Python and Matplotlib.
-
-```bash
-pip install matplotlib
-```
-
-## How to Run
-
-Run the Python file:
-
-```bash
-python3 disk_scheduling_simulator.py
-```
-
-The results will be printed in the terminal, and the graphs will open automatically.
 
 ## Expected Result Summary
 
